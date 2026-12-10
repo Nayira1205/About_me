@@ -69,7 +69,7 @@ An AI-powered application that analyzes social media content and generates actio
 
 **Tech:** JavaScript, Node.js, Express, Groq API, PDF Parsing, Tesseract.js, Docker.
 
-🔗 [GitHub Repository](https://github.com/Nayira1205/social-media-content-analyzer)
+🔗 [Live Application](https://social-media-content-analyzer-7oxj.onrender.com/) | [GitHub Repository](https://github.com/Nayira1205/social-media-content-analyzer)
 
 #### 2. Bihar Explorer — Full-Stack Tourism Platform
 
