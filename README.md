@@ -5,12 +5,6 @@
   Computer Science Student | Backend & Full-Stack Developer | Aspiring AI Engineer
 </h3>
 
-<p align="center">
-  <a href="https://github.com/Nayira1205">
-    <img src="https://komarev.com/ghpvc/?username=Nayira1205&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views"/>
-  </a>
-</p>
-
 ---
 
 ### 👩‍💻 About Me
