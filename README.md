@@ -17,6 +17,8 @@
 <a href="https://www.linkedin.com/in/nayira-sri-83727a2b0/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1B1535?style=for-the-badge&logo=linkedin&logoColor=FFB547" /></a>
 <a href="https://bihar-explorer.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C5CFF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="mailto:srinayira26314@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-FFB547?style=for-the-badge&logo=gmail&logoColor=1B1535" /></a>
+<a href="https://leetcode.com/u/nayirasri/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFB547?style=for-the-badge&logo=leetcode&logoColor=1B1535" /></a>
+<a href="https://www.codechef.com/users/YOUR_CODECHEF_USERNAME"><img src="https://img.shields.io/badge/CodeChef-Profile-7C5CFF?style=for-the-badge&logo=codechef&logoColor=white" /></a>
 <a href="https://github.com/Nayira1205?tab=repositories"><img src="https://img.shields.io/badge/Repos-Explore-1B1535?style=for-the-badge&logo=github&logoColor=FFB547" /></a>
 
 </div>
@@ -50,6 +52,37 @@ I'm a final-year **B.Tech Computer Science & Business Systems** student at **VIT
 <img src="https://img.shields.io/badge/Accessibility-88-7C5CFF?style=flat-square&logo=lighthouse&logoColor=white" />
 <img src="https://img.shields.io/badge/Best_Practices-96-FFB547?style=flat-square&logo=lighthouse&logoColor=1B1535" />
 <img src="https://img.shields.io/badge/SEO-100-7C5CFF?style=flat-square&logo=lighthouse&logoColor=white" />
+
+</div>
+
+---
+
+## 🧩 Problem Solving
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="middle" width="340">
+  <a href="https://leetcode.com/u/nayirasri/">
+    <img src="assets/leetcode-rewind-2026.png" width="320" alt="LeetCode Rewind 2026" />
+  </a>
+</td>
+<td valign="middle">
+
+**LeetCode Rewind 2026** 🕹️
+
+- 🟢 **68** Easy · 🟡 **40** Medium · 🔴 **11** Hard
+- 🔥 **14-day** best streak, **24** daily challenges (DCC) completed
+- ⚙️ Solving primarily in **C++**
+- 🏅 **250+** problems on CodeChef (Problem Solver - Bronze)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFB547?style=for-the-badge&logo=leetcode&logoColor=1B1535)](https://leetcode.com/u/nayirasri/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-7C5CFF?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/YOUR_CODECHEF_USERNAME)
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -102,7 +135,7 @@ Extracts text from PDFs and scanned images (OCR), scores engagement with explain
 
 `Node.js` `Express` `Groq` `Tesseract.js` `Docker`
 
-[**Live Demo →**](https://social-media-content-analyzer-7oxj.onrender.com/) · [**GitHub →**](https://github.com/Nayira1205/social-media-content-analyzer) · [**Live Agensi.io →**](https://www.agensi.io/skills/socialpostlens-engagement-analyzer)
+[**Live Demo →**](https://social-media-content-analyzer-7oxj.onrender.com/) · [**GitHub →**](https://github.com/Nayira1205/social-media-content-analyzer)
 
 </td>
 </tr>
@@ -116,7 +149,7 @@ NLP workflow that cleans product reviews, classifies overall sentiment and surfa
 
 `Python` `pandas` `scikit-learn` `NLTK` `Streamlit`
 
-[**Live Demo →**](reviewlens-4gnunrorggoxapgqfdwyis.streamlit.app/) · [**GitHub →**](https://github.com/Nayira1205?tab=repositories)
+[**GitHub →**](https://github.com/Nayira1205?tab=repositories)
 
 </td>
 <td width="50%" valign="top">
@@ -220,6 +253,8 @@ I'm actively looking for **SDE / Software Engineering internship and full-time o
 <a href="https://github.com/Nayira1205"><img src="https://img.shields.io/badge/GitHub-1B1535?style=for-the-badge&logo=github&logoColor=FFB547" /></a>
 <a href="https://bihar-explorer.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C5CFF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="mailto:srinayira26314@gmail.com"><img src="https://img.shields.io/badge/Email-FFB547?style=for-the-badge&logo=gmail&logoColor=1B1535" /></a>
+<a href="https://leetcode.com/u/nayirasri/"><img src="https://img.shields.io/badge/LeetCode-FFB547?style=for-the-badge&logo=leetcode&logoColor=1B1535" /></a>
+<a href="https://www.codechef.com/users/YOUR_CODECHEF_USERNAME"><img src="https://img.shields.io/badge/CodeChef-7C5CFF?style=for-the-badge&logo=codechef&logoColor=white" /></a>
 
 <br/><br/>
 
