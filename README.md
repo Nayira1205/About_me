@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B1535,50:7C5CFF,100:FFB547&height=200&section=header&text=Nayira%20Sri&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Full-Stack%20Developer%20%7C%20Aspiring%20AI%20Engineer&descSize=18&descAlignY=60" alt="Nayira Sri banner" />
+<img src="assets/banner.svg" alt="Nayira Sri banner" width="100%" />
 
 <a href="https://github.com/Nayira1205">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=7C5CFF&center=true&vCenter=true&width=640&lines=Building+reliable+backends+%F0%9F%9B%A0%EF%B8%8F;Making+apps+smarter+with+LLMs+%F0%9F%A4%96;Final-year+CSBS+%40+VIT-AP+%F0%9F%8E%93;Open+to+SDE+internships+%26+roles+%F0%9F%9A%80" alt="Typing animation" />
@@ -258,7 +258,7 @@ I'm actively looking for **SDE / Software Engineering internship and full-time o
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB547,50:7C5CFF,100:1B1535&height=110&section=footer" alt="footer" />
+<img src="assets/footer.svg" alt="footer" width="100%" />
 
 <i>Building, learning and improving, one project at a time. 🦉</i>
 
